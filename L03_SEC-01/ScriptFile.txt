@@ -1,0 +1,23 @@
+Script started on 2026-12-02 06:22:40+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="218" LINES="25"]
+[?2004h[0;32m@DineshSunny [0m➜ [1;34m/workspaces/Security_HandshakeAndBlockChain/L03_SEC-01 [0;36m([1;31mmain[0;36m) [0m$ [7mnode demo.mjs[27mnode demo.mjs
+[?2004lPASS  Gateway certificate verified and TLS 1.3 negotiated X25519MLKEM768
+[Gateway -> Controller] CHALLENGE 4747563c20eafcaeb68ddd2a9c692a5318a4c3e6debedf7a410da584220b1c65
+[Controller -> Gateway] START 4747563c20eafcaeb68ddd2a9c692a5318a4c3e6debedf7a410da584220b1c65
+[Gateway -> Controller] ESTABLISHED controller-01
+PASS  Registered controller authenticated and established a session
+
+[Controller -> Gateway, replay] START 4747563c20eafcaeb68ddd2a9c692a5318a4c3e6debedf7a410da584220b1c65
+[Gateway -> Controller] DENIED CHALLENGE
+PASS  Reuse of a consumed challenge was rejected
+
+[Gateway -> Controller, new connection] CHALLENGE 83d2b78842ccdf0eab844b0adab34cfe0a3f996e1b9c80d6512ac8cdd2b9013c
+[Controller -> Gateway, old response] START 4747563c20eafcaeb68ddd2a9c692a5318a4c3e6debedf7a410da584220b1c65
+[Gateway -> Controller] DENIED CHALLENGE
+PASS  A replay on a different TLS connection was rejected
+
+PASS  A trusted certificate without a device registration was denied
+PASS  A controller certificate signed by an untrusted CA was denied
+[?2004h[0;32m@DineshSunny [0m➜ [1;34m/workspaces/Security_HandshakeAndBlockChain/L03_SEC-01 [0;36m([1;31mmain[0;36m) [0m$ script[K[K[K[K[K[Kexit
+[?2004lexit
+
+Script done on 2026-12-02 06:25:27+00:00 [COMMAND_EXIT_CODE="0"]
