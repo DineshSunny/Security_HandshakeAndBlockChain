@@ -1,0 +1,17 @@
+{
+  "name": "midterm-sec-03",
+  "version": "1.0.0",
+  "description": "SE 640 midterm blockchain device registry",
+  "scripts": {
+    "test": "node demo.cjs"
+  },
+  "keywords": [],
+  "author": "Dinesh Seveti",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ethers": "6.15.0",
+    "ganache": "7.9.2",
+    "solc": "0.8.28"
+  }
+}
