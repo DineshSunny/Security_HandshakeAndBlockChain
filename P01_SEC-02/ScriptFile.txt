@@ -1,0 +1,10 @@
+Script started on 2026-12-03 04:57:28+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="218" LINES="25"]
+[?2004h[0;32m@DineshSunny [0m➜ [1;34m/workspaces/Security_HandshakeAndBlockChain/P01_SEC-02 [0;36m([1;31mmain[0;36m) [0m$ exitnode demo.mjs
+[?2004lPASS  Modified ciphertext rejected over the socket
+PASS  Encrypted command and encrypted telemetry completed a round trip
+PASS  Replay of an accepted packet rejected
+PASS  Rekeyed connection rejected old ciphertext and accepted a fresh round trip
+[?2004h[0;32m@DineshSunny [0m➜ [1;34m/workspaces/Security_HandshakeAndBlockChain/P01_SEC-02 [0;36m([1;31mmain[0;36m) [0m$ ex it[K[K[K[Kxit
+[?2004lexit
+
+Script done on 2026-12-03 04:57:35+00:00 [COMMAND_EXIT_CODE="0"]
